@@ -9,7 +9,7 @@ endobj
 <<
 /Type /Pages
 /Count 28
-/Kids [ 4 0 R 21 0 R 25 0 R 28 0 R 31 0 R 34 0 R 37 0 R 40 0 R 43 0 R 46 0 R 49 0 R 52 0 R 55 0 R 58 0 R 61 0 R 64 0 R 67 0 R 70 0 R 73 0 R 76 0 R 79 0 R 82 0 R 85 0 R 88 0 R 91 0 R 94 0 R 97 0 R 100 0 R ]
+/Kids [ 4 0 R 21 0 R 26 0 R 30 0 R 33 0 R 37 0 R 40 0 R 44 0 R 47 0 R 51 0 R 54 0 R 58 0 R 61 0 R 65 0 R 68 0 R 72 0 R 75 0 R 79 0 R 82 0 R 86 0 R 89 0 R 93 0 R 96 0 R 100 0 R 103 0 R 107 0 R 110 0 R 114 0 R ]
 >>
 endobj
 3 0 obj
@@ -43,7 +43,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 73257
+/Length 73262
 >>
 stream
 q
@@ -2696,8 +2696,7 @@ BT
 /F1-0 12 Tf
 14.4 TL
 ET
-1 1 1 rg
-1 1 1 RG
+1 0.976471 0.933333 rg
 n
 185.196 30.2 117.296 13.2 re
 f*
@@ -2981,6 +2980,7 @@ endobj
 /F1 6 0 R
 /F1-0 23 0 R
 /F1-1 24 0 R
+/F1-2 25 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -2997,9 +2997,10 @@ endobj
 endobj
 22 0 obj
 <<
-/Length 15033
+/Length 15356
 >>
 stream
+q
 q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -3427,7 +3428,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -3655,6 +3655,36 @@ T*
 ET
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-2 12 Tf
+14.4 TL
+ET
+1 0.956863 0.839216 rg
+n
+51 157.35 502.013 15.6 re
+f*
+1 0.956863 0.839216 rg
+n
+51 144.85 98.777 15.6 re
+f*
+0.168627 0.176471 0.258824 rg
+BT
+/F1-2 9.324 Tf
+11.1888 TL
+ET
+BT
+1 0 0 1 52 161.622 Tm
+(Lessons follow the day numbers in the table above\056) Tj
+T*
+ET
+Q
+
 endstream
 endobj
 23 0 obj
@@ -3677,12 +3707,22 @@ endobj
 endobj
 25 0 obj
 <<
-/Contents 26 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 27 0 R
+/F1-0 28 0 R
+/F1-1 29 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -3697,11 +3737,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-26 0 obj
+27 0 obj
 <<
-/Length 75485
+/Length 75727
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .890196 .960784 .94902 rg
@@ -6467,15 +6508,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.890196 0.960784 0.94902 rg
+n
+171.1645 736.025 49.9855 13.9 re
+f*
+0.086275 0.392157 0.364706 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 171.6645 739.643 Tm
+(DAY 52) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-27 0 obj
+28 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -6484,14 +6550,23 @@ endobj
 /Type /Font
 >>
 endobj
-28 0 obj
+29 0 obj
 <<
-/Contents 29 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+30 0 obj
+<<
+/Contents 31 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 30 0 R
+/F1-0 32 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -6506,9 +6581,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-29 0 obj
+31 0 obj
 <<
-/Length 11732
+/Length 11723
 >>
 stream
 q
@@ -7036,7 +7111,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -7044,7 +7118,7 @@ Q
 
 endstream
 endobj
-30 0 obj
+32 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -7053,14 +7127,15 @@ endobj
 /Type /Font
 >>
 endobj
-31 0 obj
+33 0 obj
 <<
-/Contents 32 0 R
+/Contents 34 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 33 0 R
+/F1-0 35 0 R
+/F1-1 36 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -7075,11 +7150,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-32 0 obj
+34 0 obj
 <<
-/Length 21360
+/Length 21603
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .992157 .929412 .878431 rg
@@ -7862,15 +7938,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.992157 0.929412 0.878431 rg
+n
+171.1645 736.025 48.2345 13.9 re
+f*
+0.639216 0.278431 0.058824 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 171.6645 739.643 Tm
+(DAY 53) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-33 0 obj
+35 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -7879,14 +7980,23 @@ endobj
 /Type /Font
 >>
 endobj
-34 0 obj
+36 0 obj
 <<
-/Contents 35 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+37 0 obj
+<<
+/Contents 38 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 36 0 R
+/F1-0 39 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -7901,9 +8011,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-35 0 obj
+38 0 obj
 <<
-/Length 9680
+/Length 9671
 >>
 stream
 q
@@ -8325,7 +8435,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -8333,7 +8442,7 @@ Q
 
 endstream
 endobj
-36 0 obj
+39 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -8342,14 +8451,15 @@ endobj
 /Type /Font
 >>
 endobj
-37 0 obj
+40 0 obj
 <<
-/Contents 38 0 R
+/Contents 41 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 39 0 R
+/F1-0 42 0 R
+/F1-1 43 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -8364,11 +8474,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-38 0 obj
+41 0 obj
 <<
-/Length 15081
+/Length 15323
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .937255 .909804 .980392 rg
@@ -8911,15 +9022,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.937255 0.909804 0.980392 rg
+n
+171.1645 736.025 49.161 13.9 re
+f*
+0.333333 0.196078 0.588235 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 171.6645 739.643 Tm
+(DAY 54) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-39 0 obj
+42 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -8928,14 +9064,23 @@ endobj
 /Type /Font
 >>
 endobj
-40 0 obj
+43 0 obj
 <<
-/Contents 41 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+44 0 obj
+<<
+/Contents 45 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 42 0 R
+/F1-0 46 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -8950,9 +9095,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-41 0 obj
+45 0 obj
 <<
-/Length 12888
+/Length 12879
 >>
 stream
 q
@@ -9469,7 +9614,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -9477,7 +9621,7 @@ Q
 
 endstream
 endobj
-42 0 obj
+46 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -9486,14 +9630,15 @@ endobj
 /Type /Font
 >>
 endobj
-43 0 obj
+47 0 obj
 <<
-/Contents 44 0 R
+/Contents 48 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 45 0 R
+/F1-0 49 0 R
+/F1-1 50 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -9508,11 +9653,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-44 0 obj
+48 0 obj
 <<
-/Length 11650
+/Length 11893
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .890196 .937255 .984314 rg
@@ -9926,15 +10072,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.890196 0.937255 0.984314 rg
+n
+171.1645 736.025 44.9195 13.9 re
+f*
+0.105882 0.321569 0.588235 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 171.6645 739.643 Tm
+(DAY 55) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-45 0 obj
+49 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -9943,14 +10114,23 @@ endobj
 /Type /Font
 >>
 endobj
-46 0 obj
+50 0 obj
 <<
-/Contents 47 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+51 0 obj
+<<
+/Contents 52 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 48 0 R
+/F1-0 53 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -9965,9 +10145,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-47 0 obj
+52 0 obj
 <<
-/Length 10418
+/Length 10409
 >>
 stream
 q
@@ -10379,7 +10559,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -10387,7 +10566,7 @@ Q
 
 endstream
 endobj
-48 0 obj
+53 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -10396,14 +10575,15 @@ endobj
 /Type /Font
 >>
 endobj
-49 0 obj
+54 0 obj
 <<
-/Contents 50 0 R
+/Contents 55 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 51 0 R
+/F1-0 56 0 R
+/F1-1 57 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -10418,11 +10598,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-50 0 obj
+55 0 obj
 <<
-/Length 9173
+/Length 9415
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .984314 .894118 .894118 rg
@@ -10737,15 +10918,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.984314 0.894118 0.894118 rg
+n
+171.4535 736.025 30.6905 13.9 re
+f*
+0.631373 0.14902 0.184314 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 171.9535 739.643 Tm
+(DAY 56) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-51 0 obj
+56 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -10754,14 +10960,23 @@ endobj
 /Type /Font
 >>
 endobj
-52 0 obj
+57 0 obj
 <<
-/Contents 53 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+58 0 obj
+<<
+/Contents 59 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 54 0 R
+/F1-0 60 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -10776,9 +10991,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-53 0 obj
+59 0 obj
 <<
-/Length 13236
+/Length 13227
 >>
 stream
 q
@@ -11326,7 +11541,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -11334,7 +11548,7 @@ Q
 
 endstream
 endobj
-54 0 obj
+60 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -11343,14 +11557,15 @@ endobj
 /Type /Font
 >>
 endobj
-55 0 obj
+61 0 obj
 <<
-/Contents 56 0 R
+/Contents 62 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 57 0 R
+/F1-0 63 0 R
+/F1-1 64 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -11365,11 +11580,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-56 0 obj
+62 0 obj
 <<
-/Length 11291
+/Length 11529
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .894118 .952941 .898039 rg
@@ -11740,15 +11956,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.894118 0.952941 0.898039 rg
+n
+171.4535 736.025 30.6905 13.9 re
+f*
+0.137255 0.4 0.176471 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 171.9535 739.643 Tm
+(DAY 56) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-57 0 obj
+63 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -11757,14 +11998,23 @@ endobj
 /Type /Font
 >>
 endobj
-58 0 obj
+64 0 obj
 <<
-/Contents 59 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+65 0 obj
+<<
+/Contents 66 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 60 0 R
+/F1-0 67 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -11779,9 +12029,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-59 0 obj
+66 0 obj
 <<
-/Length 9153
+/Length 9144
 >>
 stream
 q
@@ -12182,7 +12432,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -12190,7 +12439,7 @@ Q
 
 endstream
 endobj
-60 0 obj
+67 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -12199,14 +12448,15 @@ endobj
 /Type /Font
 >>
 endobj
-61 0 obj
+68 0 obj
 <<
-/Contents 62 0 R
+/Contents 69 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 63 0 R
+/F1-0 70 0 R
+/F1-1 71 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -12221,11 +12471,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-62 0 obj
+69 0 obj
 <<
-/Length 10276
+/Length 10510
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .984314 .945098 .85098 rg
@@ -12576,15 +12827,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.984314 0.945098 0.85098 rg
+n
+171.4535 736.025 30.6905 13.9 re
+f*
+0.478431 0.32549 0 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 171.9535 739.643 Tm
+(DAY 56) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-63 0 obj
+70 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -12593,14 +12869,23 @@ endobj
 /Type /Font
 >>
 endobj
-64 0 obj
+71 0 obj
 <<
-/Contents 65 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+72 0 obj
+<<
+/Contents 73 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 66 0 R
+/F1-0 74 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -12615,9 +12900,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-65 0 obj
+73 0 obj
 <<
-/Length 15188
+/Length 15179
 >>
 stream
 q
@@ -13274,7 +13559,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -13282,7 +13566,7 @@ Q
 
 endstream
 endobj
-66 0 obj
+74 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -13291,14 +13575,15 @@ endobj
 /Type /Font
 >>
 endobj
-67 0 obj
+75 0 obj
 <<
-/Contents 68 0 R
+/Contents 76 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 69 0 R
+/F1-0 77 0 R
+/F1-1 78 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -13313,11 +13598,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-68 0 obj
+76 0 obj
 <<
-/Length 15499
+/Length 15741
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .992157 .929412 .878431 rg
@@ -13862,15 +14148,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.992157 0.929412 0.878431 rg
+n
+172.0655 736.025 54.754 13.9 re
+f*
+0.639216 0.278431 0.058824 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 172.5655 739.643 Tm
+(DAY 61) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-69 0 obj
+77 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -13879,14 +14190,23 @@ endobj
 /Type /Font
 >>
 endobj
-70 0 obj
+78 0 obj
 <<
-/Contents 71 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+79 0 obj
+<<
+/Contents 80 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 72 0 R
+/F1-0 81 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -13901,9 +14221,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-71 0 obj
+80 0 obj
 <<
-/Length 10888
+/Length 10879
 >>
 stream
 q
@@ -14400,7 +14720,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -14408,7 +14727,7 @@ Q
 
 endstream
 endobj
-72 0 obj
+81 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -14417,14 +14736,15 @@ endobj
 /Type /Font
 >>
 endobj
-73 0 obj
+82 0 obj
 <<
-/Contents 74 0 R
+/Contents 83 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 75 0 R
+/F1-0 84 0 R
+/F1-1 85 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -14439,11 +14759,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-74 0 obj
+83 0 obj
 <<
-/Length 8311
+/Length 8554
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .937255 .909804 .980392 rg
@@ -14697,15 +15018,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.937255 0.909804 0.980392 rg
+n
+172.0655 736.025 50.1045 13.9 re
+f*
+0.333333 0.196078 0.588235 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 172.5655 739.643 Tm
+(DAY 62) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-75 0 obj
+84 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -14714,14 +15060,23 @@ endobj
 /Type /Font
 >>
 endobj
-76 0 obj
+85 0 obj
 <<
-/Contents 77 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+86 0 obj
+<<
+/Contents 87 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 78 0 R
+/F1-0 88 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -14736,9 +15091,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-77 0 obj
+87 0 obj
 <<
-/Length 9974
+/Length 9965
 >>
 stream
 q
@@ -15141,7 +15496,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -15149,7 +15503,7 @@ Q
 
 endstream
 endobj
-78 0 obj
+88 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -15158,14 +15512,15 @@ endobj
 /Type /Font
 >>
 endobj
-79 0 obj
+89 0 obj
 <<
-/Contents 80 0 R
+/Contents 90 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 81 0 R
+/F1-0 91 0 R
+/F1-1 92 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -15180,11 +15535,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-80 0 obj
+90 0 obj
 <<
-/Length 11546
+/Length 11789
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .890196 .937255 .984314 rg
@@ -15601,15 +15957,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.890196 0.937255 0.984314 rg
+n
+172.0655 736.025 53.9805 13.9 re
+f*
+0.105882 0.321569 0.588235 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 172.5655 739.643 Tm
+(DAY 63) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-81 0 obj
+91 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -15618,14 +15999,23 @@ endobj
 /Type /Font
 >>
 endobj
-82 0 obj
+92 0 obj
 <<
-/Contents 83 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+93 0 obj
+<<
+/Contents 94 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 84 0 R
+/F1-0 95 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -15640,9 +16030,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-83 0 obj
+94 0 obj
 <<
-/Length 15111
+/Length 15102
 >>
 stream
 q
@@ -16296,7 +16686,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -16304,7 +16693,7 @@ Q
 
 endstream
 endobj
-84 0 obj
+95 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -16313,14 +16702,15 @@ endobj
 /Type /Font
 >>
 endobj
-85 0 obj
+96 0 obj
 <<
-/Contents 86 0 R
+/Contents 97 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 87 0 R
+/F1-0 98 0 R
+/F1-1 99 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -16335,11 +16725,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-86 0 obj
+97 0 obj
 <<
-/Length 9605
+/Length 9845
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .984314 .894118 .894118 rg
@@ -16681,15 +17072,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.984314 0.894118 0.894118 rg
+n
+171.836 736.025 55.4425 13.9 re
+f*
+0.631373 0.14902 0.184314 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 172.336 739.643 Tm
+(DAY 64) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-87 0 obj
+98 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -16698,14 +17114,23 @@ endobj
 /Type /Font
 >>
 endobj
-88 0 obj
+99 0 obj
 <<
-/Contents 89 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+100 0 obj
+<<
+/Contents 101 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 90 0 R
+/F1-0 102 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -16720,9 +17145,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-89 0 obj
+101 0 obj
 <<
-/Length 12965
+/Length 12956
 >>
 stream
 q
@@ -17245,7 +17670,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -17253,7 +17677,7 @@ Q
 
 endstream
 endobj
-90 0 obj
+102 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -17262,14 +17686,15 @@ endobj
 /Type /Font
 >>
 endobj
-91 0 obj
+103 0 obj
 <<
-/Contents 92 0 R
+/Contents 104 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 93 0 R
+/F1-0 105 0 R
+/F1-1 106 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -17284,11 +17709,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-92 0 obj
+104 0 obj
 <<
-/Length 13886
+/Length 14122
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .894118 .952941 .898039 rg
@@ -17741,15 +18167,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.894118 0.952941 0.898039 rg
+n
+171.836 736.025 46.4325 13.9 re
+f*
+0.137255 0.4 0.176471 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 172.336 739.643 Tm
+(DAY 65) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-93 0 obj
+105 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -17758,14 +18209,23 @@ endobj
 /Type /Font
 >>
 endobj
-94 0 obj
+106 0 obj
 <<
-/Contents 95 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+107 0 obj
+<<
+/Contents 108 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 96 0 R
+/F1-0 109 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -17780,9 +18240,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-95 0 obj
+108 0 obj
 <<
-/Length 13882
+/Length 13873
 >>
 stream
 q
@@ -18437,7 +18897,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -18445,7 +18904,7 @@ Q
 
 endstream
 endobj
-96 0 obj
+109 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -18454,14 +18913,15 @@ endobj
 /Type /Font
 >>
 endobj
-97 0 obj
+110 0 obj
 <<
-/Contents 98 0 R
+/Contents 111 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 99 0 R
+/F1-0 112 0 R
+/F1-1 113 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -18476,11 +18936,12 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-98 0 obj
+111 0 obj
 <<
-/Length 7349
+/Length 7587
 >>
 stream
+q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .94902 .956863 .972549 rg
@@ -18731,15 +19192,40 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+0.94902 0.956863 0.972549 rg
+n
+171.836 736.025 44.231 13.9 re
+f*
+0.168627 0.364706 0.54902 rg
+BT
+/F1-1 8.806 Tf
+10.5672 TL
+ET
+BT
+1 0 0 1 172.336 739.643 Tm
+(DAY 66) Tj
+T*
+ET
+Q
+
 endstream
 endobj
-99 0 obj
+112 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -18748,14 +19234,23 @@ endobj
 /Type /Font
 >>
 endobj
-100 0 obj
+113 0 obj
 <<
-/Contents 101 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+114 0 obj
+<<
+/Contents 115 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 102 0 R
+/F1-0 116 0 R
 /F2+0 9 0 R
 /F3+0 13 0 R
 /F4+0 17 0 R
@@ -18770,9 +19265,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-101 0 obj
+115 0 obj
 <<
-/Length 12867
+/Length 12858
 >>
 stream
 q
@@ -19286,7 +19781,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -19294,7 +19788,7 @@ Q
 
 endstream
 endobj
-102 0 obj
+116 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -19304,116 +19798,130 @@ endobj
 >>
 endobj
 xref
-0 103
+0 117
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
-0000000304 00000 n 
-0000000353 00000 n 
-0000000626 00000 n 
-0000073936 00000 n 
-0000074043 00000 n 
-0000074150 00000 n 
-0000074257 00000 n 
-0000074885 00000 n 
-0000075112 00000 n 
-0000081475 00000 n 
-0000082230 00000 n 
-0000082863 00000 n 
-0000083087 00000 n 
-0000089538 00000 n 
-0000090300 00000 n 
-0000090928 00000 n 
-0000091154 00000 n 
-0000098130 00000 n 
-0000098881 00000 n 
-0000099158 00000 n 
-0000114245 00000 n 
-0000114353 00000 n 
-0000114461 00000 n 
-0000114725 00000 n 
-0000190264 00000 n 
-0000190372 00000 n 
-0000190636 00000 n 
-0000202422 00000 n 
-0000202530 00000 n 
-0000202794 00000 n 
-0000224208 00000 n 
-0000224316 00000 n 
-0000224580 00000 n 
-0000234313 00000 n 
-0000234421 00000 n 
-0000234685 00000 n 
-0000249820 00000 n 
-0000249928 00000 n 
-0000250192 00000 n 
-0000263134 00000 n 
-0000263242 00000 n 
-0000263506 00000 n 
-0000275210 00000 n 
-0000275318 00000 n 
-0000275582 00000 n 
-0000286054 00000 n 
-0000286162 00000 n 
-0000286426 00000 n 
-0000295652 00000 n 
-0000295760 00000 n 
-0000296024 00000 n 
-0000309314 00000 n 
-0000309422 00000 n 
-0000309686 00000 n 
-0000321031 00000 n 
-0000321139 00000 n 
-0000321403 00000 n 
-0000330609 00000 n 
-0000330717 00000 n 
-0000330981 00000 n 
-0000341311 00000 n 
-0000341419 00000 n 
-0000341683 00000 n 
-0000356925 00000 n 
-0000357033 00000 n 
-0000357297 00000 n 
-0000372850 00000 n 
-0000372958 00000 n 
-0000373222 00000 n 
-0000384164 00000 n 
-0000384272 00000 n 
-0000384536 00000 n 
-0000392900 00000 n 
-0000393008 00000 n 
-0000393272 00000 n 
-0000403299 00000 n 
-0000403407 00000 n 
-0000403671 00000 n 
-0000415271 00000 n 
-0000415379 00000 n 
-0000415643 00000 n 
-0000430808 00000 n 
-0000430916 00000 n 
-0000431180 00000 n 
-0000440838 00000 n 
-0000440946 00000 n 
-0000441210 00000 n 
-0000454229 00000 n 
-0000454337 00000 n 
-0000454601 00000 n 
-0000468541 00000 n 
-0000468649 00000 n 
-0000468913 00000 n 
-0000482849 00000 n 
-0000482957 00000 n 
-0000483221 00000 n 
-0000490623 00000 n 
-0000490731 00000 n 
-0000490998 00000 n 
-0000503920 00000 n 
+0000000308 00000 n 
+0000000357 00000 n 
+0000000630 00000 n 
+0000073945 00000 n 
+0000074052 00000 n 
+0000074159 00000 n 
+0000074266 00000 n 
+0000074894 00000 n 
+0000075121 00000 n 
+0000081484 00000 n 
+0000082239 00000 n 
+0000082872 00000 n 
+0000083096 00000 n 
+0000089547 00000 n 
+0000090309 00000 n 
+0000090937 00000 n 
+0000091163 00000 n 
+0000098139 00000 n 
+0000098890 00000 n 
+0000099180 00000 n 
+0000114590 00000 n 
+0000114698 00000 n 
+0000114806 00000 n 
+0000114914 00000 n 
+0000115191 00000 n 
+0000190972 00000 n 
+0000191080 00000 n 
+0000191188 00000 n 
+0000191452 00000 n 
+0000203229 00000 n 
+0000203337 00000 n 
+0000203614 00000 n 
+0000225271 00000 n 
+0000225379 00000 n 
+0000225487 00000 n 
+0000225751 00000 n 
+0000235475 00000 n 
+0000235583 00000 n 
+0000235860 00000 n 
+0000251237 00000 n 
+0000251345 00000 n 
+0000251453 00000 n 
+0000251717 00000 n 
+0000264650 00000 n 
+0000264758 00000 n 
+0000265035 00000 n 
+0000276982 00000 n 
+0000277090 00000 n 
+0000277198 00000 n 
+0000277462 00000 n 
+0000287925 00000 n 
+0000288033 00000 n 
+0000288310 00000 n 
+0000297778 00000 n 
+0000297886 00000 n 
+0000297994 00000 n 
+0000298258 00000 n 
+0000311539 00000 n 
+0000311647 00000 n 
+0000311924 00000 n 
+0000323507 00000 n 
+0000323615 00000 n 
+0000323723 00000 n 
+0000323987 00000 n 
+0000333184 00000 n 
+0000333292 00000 n 
+0000333569 00000 n 
+0000344133 00000 n 
+0000344241 00000 n 
+0000344349 00000 n 
+0000344613 00000 n 
+0000359846 00000 n 
+0000359954 00000 n 
+0000360231 00000 n 
+0000376026 00000 n 
+0000376134 00000 n 
+0000376242 00000 n 
+0000376506 00000 n 
+0000387439 00000 n 
+0000387547 00000 n 
+0000387824 00000 n 
+0000396431 00000 n 
+0000396539 00000 n 
+0000396647 00000 n 
+0000396911 00000 n 
+0000406929 00000 n 
+0000407037 00000 n 
+0000407314 00000 n 
+0000419157 00000 n 
+0000419265 00000 n 
+0000419373 00000 n 
+0000419637 00000 n 
+0000434793 00000 n 
+0000434901 00000 n 
+0000435178 00000 n 
+0000445076 00000 n 
+0000445184 00000 n 
+0000445292 00000 n 
+0000445559 00000 n 
+0000458570 00000 n 
+0000458679 00000 n 
+0000458960 00000 n 
+0000473137 00000 n 
+0000473246 00000 n 
+0000473355 00000 n 
+0000473622 00000 n 
+0000487550 00000 n 
+0000487659 00000 n 
+0000487940 00000 n 
+0000495581 00000 n 
+0000495690 00000 n 
+0000495799 00000 n 
+0000496066 00000 n 
+0000508979 00000 n 
 trailer
 <<
-/Size 103
+/Size 117
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-504029
+509088
 %%EOF

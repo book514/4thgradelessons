@@ -9,7 +9,7 @@ endobj
 <<
 /Type /Pages
 /Count 18
-/Kids [ 4 0 R 21 0 R 25 0 R 29 0 R 33 0 R 37 0 R 41 0 R 45 0 R 49 0 R 53 0 R 56 0 R 60 0 R 64 0 R 68 0 R 71 0 R 75 0 R 78 0 R 81 0 R ]
+/Kids [ 4 0 R 22 0 R 26 0 R 30 0 R 34 0 R 38 0 R 42 0 R 46 0 R 50 0 R 54 0 R 57 0 R 61 0 R 65 0 R 69 0 R 72 0 R 76 0 R 79 0 R 82 0 R ]
 >>
 endobj
 3 0 obj
@@ -27,9 +27,10 @@ endobj
 /F1 6 0 R
 /F1-0 7 0 R
 /F1-1 8 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-2 9 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -43,9 +44,10 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 7226
+/Length 7782
 >>
 stream
+q
 q
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -284,7 +286,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -400,6 +401,51 @@ T*
 ET
 Q
 
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-2 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+176 282 398 27 re
+f*
+0.2 0.22 0.25 rg
+BT
+/F1-2 9.6 Tf
+11.52 TL
+ET
+BT
+1 0 0 1 178 298.4 Tm
+(Days 13 to 15\072 Days 49 to 51\056 Day 50 is the review and Day 51 is the unit test\056) Tj
+T*
+ET
+0.905882 0.941176 0.972549 rg
+n
+176 233 398 41 re
+f*
+0.2 0.22 0.25 rg
+BT
+/F1-2 9.6 Tf
+11.52 TL
+ET
+BT
+1 0 0 1 178 263.4 Tm
+(Teach Day 13 on the spare fifth day of Week 3 \050or Week 2\051\056 The review and the) Tj
+T*
+ET
+BT
+1 0 0 1 178 250.4 Tm
+(test must stay on separate days\056) Tj
+T*
+ET
+Q
+
 endstream
 endobj
 6 0 obj
@@ -431,25 +477,34 @@ endobj
 endobj
 9 0 obj
 <<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
 /BaseFont /AAAAAA+Poppins-Bold
 /FirstChar 0
-/FontDescriptor 10 0 R
+/FontDescriptor 11 0 R
 /LastChar 127
 /Name /F2+0
 /Subtype /TrueType
-/ToUnicode 12 0 R
+/ToUnicode 13 0 R
 /Type /Font
 /Widths [ 0 299 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 212 392 411 904 658 870 798 221 477 477 534 628 287 580 282 453 652 376 571 605 677 650 637 535 648 615 284 347 551 696 541 538 1080 737 659 762 727 541 547 762 731 295 578 697 477 918 752 786 624 788 652 615 591 705 730 1052 715 671 596 510 802 510 709 780 291 679 679 605 679 616 360 679 674 295 294 618 295 1059 674 637 679 679 428 558 406 674 626 866 588 632 496 499 291 499 636 500 ]
 >>
 endobj
-10 0 obj
+11 0 obj
 <<
 /Ascent 1050
 /CapHeight 705
 /Descent -350
 /Flags 262148
 /FontBBox [ -562 -606 2477 1108 ]
-/FontFile2 11 0 R
+/FontFile2 12 0 R
 /FontName /AAAAAA+Poppins-Bold
 /ItalicAngle 0
 /MissingWidth 500
@@ -457,7 +512,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-11 0 obj
+12 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 9348
@@ -489,7 +544,7 @@ lu{pØTäŒ•è)œİ¸®—›6.µœmCıIÒ¼ÅcIl–­;æñö0Ê%úGRZT™´qt®¹‚S3swá|%R(ÿï°éŠ$E
 ìip.ûéØ³)bøh–|gORNç4â<c	|>›××©(V,F-G]zµ½÷2ÌeÜÃu2ÈõÌ¼y¥Çæ$]-ãK2ŸÛ–¤…$ìsitrËmC-ôáH'·\	_§)zôßÆ-éßAZ¸­XùÛÎßN–Q°Ç}œ}kúñóÿ„iúÎ
 endstream
 endobj
-12 0 obj
+13 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 678
@@ -498,27 +553,27 @@ stream
 xœuÕİjQ†áó¹Š9l)E·ë/òÓ@Ú†¦7`tL…8£9Èİw}~’lJ+èzÇ™x°&×w7wıöØNîÇıê¡;¶›m¿»Ãşe\uíc÷´í›2k×ÛÕñ|uú\í–C3ÉÃ¯‡c·»ë7ûf>o'?óæá8¾¶.O¯O÷ûaØö‡ÏWûçõÇfòc\wã¶úßı‡—axîv]l§ÍbÑ®»MşÌ·åğ}¹ëÚÉ?½?òëuèÚÙéºĞºÚ¯»Ã°\uã²êšùtºhçq»hº~ı×½2»à™ÇÍê÷r<?;Í×"»œú*Ğ³ê{©Z«¶ª½ê¨ú¢ê/U_V}UõuÕ7U­úö½Kå/¥êÊ_*©ü¥ò—Ê_*©ü¥ò—Ê_*©ü¥ò—Ê_*ÿŒşÙ©éÏ‘MlúsdÓŸ#›şÙôçÈ¦†ÿqFlúsdÓŸ#›şÙôçÈ¦?G6ı9²éÏÑÌ…~_èø…~_èø…~_èø…~_èø…~_èø…~_èø…~_èø…~_èø•~…_éWø•~…_éWø•~…_éWø•~…_éWø•~…_éWø•~…_éWø•~…_éWø•~…_éWø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~ƒßè7ø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwø~‡ßéwøƒş€?èøƒş€?èøƒş€?èøƒş€?èøƒş€?èøƒş€?èøƒş€?èøƒş€?è?oˆó&À®À¶{ÛB«—qÌuZ‰§Åƒ•³í»·­9ìœÂûC¡
 endstream
 endobj
-13 0 obj
+14 0 obj
 <<
 /BaseFont /AAAAAA+Poppins-Regular
 /FirstChar 0
-/FontDescriptor 14 0 R
+/FontDescriptor 15 0 R
 /LastChar 127
 /Name /F3+0
 /Subtype /TrueType
-/ToUnicode 16 0 R
+/ToUnicode 17 0 R
 /Type /Font
 /Widths [ 0 212 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 267 298 292 840 622 759 739 159 454 454 486 683 198 551 210 476 628 320 575 589 629 628 635 546 631 630 213 264 555 723 539 524 1013 674 613 772 707 513 504 778 692 246 530 599 432 861 703 786 579 788 608 587 541 675 676 976 621 584 541 423 658 423 629 733 257 676 676 607 676 620 329 676 640 246 248 515 246 1030 640 640 676 676 373 522 364 640 561 820 479 563 455 462 291 462 519 500 ]
 >>
 endobj
-14 0 obj
+15 0 obj
 <<
 /Ascent 1050
 /CapHeight 698
 /Descent -350
 /Flags 4
 /FontBBox [ -531 -572 2567 1065 ]
-/FontFile2 15 0 R
+/FontFile2 16 0 R
 /FontName /AAAAAA+Poppins-Regular
 /ItalicAngle 0
 /MissingWidth 500
@@ -526,7 +581,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-15 0 obj
+16 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 9528
@@ -559,7 +614,7 @@ L4VvNnÜøRàUY¢¬]¶_ö¸ì‹ ˜ Ü ö õA;‚N^l¾1x_ğ™àOC"CâCJB\!ã!»B~òfè¢Pch%÷²
 ÉxeóµE*Ş&…1˜†qè‡>X“˜‡kĞ¬¬„zéÁºšC!ÌLğş8à\Ç(†uX¯Á±q>ŸÈ)M"Æî²üëC\±ı#±FaGÙX/¶×!İnÄÆ±ù¼’®ë×"Ï>„7ÂÛPÂ2¨‚Uß"ã|H‘œ™f£¹ÿü5Øùpiß€IŞí®¯i„d+›·ªJíÆŞJ°c=ÄaÁŒõzëFšnn…$HÅ¹rÄÁ¿i¾2†íÓîÇs ì$Mú†¦ûçH4é—g¾gôÏ¬ÛÏ×^Æ¹1KÖa«[S\&¥bë.ì3ôğuøèõ ÔJnÙmCÙV¢EÆ8ì\ÊyØ9örØ,”Œ••s$›ÏwF7×Z?·A§_›S~c³Œo1Ôğö$êeå7´4T™¶ÇptyNpjé\Ç}8_…ÿ–,W–&3ÂJY:F¢bY¬B–!³Ë(Èev|*dY¦L‡­…2Üe² ™ZV„s³p|¿má3K‘fö–â\<ös±§“ÅóÑx,™ø4ÌRÎå4ıcÉ|ŞÀk†›'³ÊºÑfkÑ–3ÖîÆµLr÷s›Œq;³]¾Îïs>[sŒA„4sßòY!û“\=Üsİh…!éáëÃ_Ïù¸‘Â˜ßşnîIÿRÃ}EËŸzşÌc™ûyŸ|Ëïÿ IÍ
 endstream
 endobj
-16 0 obj
+17 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 680
@@ -569,27 +624,27 @@ xœ}ÕİjQ†ás¯b[JÑíúKA„ü4ƒ¶¡é˜qL…8£äî»>¿lJ© ëg6>àÁš^ßİÜõÛc3½÷íCwl6Û~=v‡ıi
 ô¼ú^ªÖª­j¯:ª¾¨úKÕ—U_U}]õMÕ_«¾}ïRùK©ºò—Ê_*©ü¥ò—Ê_*©ü¥ò—Ê_*©ü¥ò—Ê?§~núsdÓŸ#›şÙôçÈ¦?G6ı9²éŸãœÓŸ#›şÙôçÈ¦?G6ı9²éÏ‘MlúsLB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüB¿À/ôüJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üJ¿Â¯ô+üF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüF¿ÁoôüN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üN¿Ãïô;üAÀôüAÀôüAÀôüAÀôüAÀôüAÀôüAÀôüAÀô¿nˆ×M€]µ÷¶ˆÚÓ8æ:ïÆóâÁÊÙöİÛúöNáıê¡¤ô
 endstream
 endobj
-17 0 obj
+18 0 obj
 <<
 /BaseFont /AAAAAA+Poppins-Italic
 /FirstChar 0
-/FontDescriptor 18 0 R
+/FontDescriptor 19 0 R
 /LastChar 127
 /Name /F4+0
 /Subtype /TrueType
-/ToUnicode 20 0 R
+/ToUnicode 21 0 R
 /Type /Font
 /Widths [ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 298 298 292 840 622 675 750 159 455 454 486 683 198 551 210 476 628 320 575 589 629 628 635 546 631 630 213 264 555 723 539 524 1011 674 613 772 707 513 504 778 691 246 530 599 432 861 703 786 579 788 608 582 541 675 676 976 621 584 541 423 509 423 629 733 257 676 676 607 676 620 329 676 640 246 248 515 246 1030 640 640 676 676 373 522 364 640 561 820 479 563 455 462 291 462 519 500 ]
 >>
 endobj
-18 0 obj
+19 0 obj
 <<
 /Ascent 1050
 /CapHeight 698
 /Descent -350
 /Flags 68
 /FontBBox [ -527 -572 2629 1065 ]
-/FontFile2 19 0 R
+/FontFile2 20 0 R
 /FontName /AAAAAA+Poppins-Italic
 /ItalicAngle -10
 /MissingWidth 500
@@ -597,7 +652,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-19 0 obj
+20 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 10180
@@ -636,7 +691,7 @@ i#ƒ5 »_¯ãõØ¨Ögq>/¼Ô=‚—§÷äÔ<yÿıäñ@ó[x\x ,—8í¯ª!#Ï*W·”NŞe,„òÔdM³¶ÓZlã¤sá
 y-TÁukS§¡?Ëô´à¨¦×HÓÆpG¡—†šîÓN=<—î(hf”i?åÃ\àÏÂw“‰b‡´:ËğZ v‘æÜ áé5-†ù¹V·+z§Vfr;ØjÔ‚İĞš„ÖVÆå2’v‚i`‚É¢7PiÌ¢»xK[Ì1Øµ”[®¡@eìcØ0¾…ÁgôJ[ÃÙµë®p3Ê´6³£`Ç6·†=‹ÎÒukQ'k/‚^ÒnĞÒP¥ÚƒÑXsQ30OÁ|;Phù¿aI-ÒiJ“¤ÙÒZ©YÚ*-”6K	ŒÄJ›á®•¶H‹¤eĞÒHawIÅÒ,i5ÌÙ`tÎÉğmp•„ÛN6“4[¡—sĞ·@¯âÍ€«î¶UÊF#;<–ËæmìIqË¥.é8Øì&°åŠµÇA–E¦ãif“9fgº»—Â>²ÕÃØõÌ·BV(€ş"ÓÆóÜQ°Âf™`Â_fëŒ…¹°ıG™'ı#Èæ+Fv7±{9Í.h&|œş/ÜŸÿ<`nŒ
 endstream
 endobj
-20 0 obj
+21 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 674
@@ -645,18 +700,18 @@ stream
 xœuÕËjÛP…á¹ŸBÃ–Rìã}KÁÒ¤z¡é8²œbYÈÎ oß½¼Lr(­ÀŞ¿úf{z³º]õ»S3ı1ÚûîÔlwıfì‡ç±íš‡îq×OÊ¼ÙìÚÓåîüßî×Ãdš‡ï_§n¿ê·‡ÉbÑLæÃãi|iŞ]Ÿ¯?Ã°ëW§õÓ®}?™~7İ¸ëÿÿÆıó0<uû®?5³ÉrÙlºm~êëzø¶ŞwÍôŸÇŞ^úõ2tÍü|_(n›î8¬Ûn\÷İd1›-›EÜ-']¿ùëY™_ñÌÃ¶ı½/ïÎòZf—ªçUKÕZµUíUGÕWUªúºêÏUßT}[õ—ªïŞºTşRùKå/•¿TşRùKå/•¿TşRùKå/•¿TşRùKå/•NÿüÜôçÈ¦?G6ı9²éÏ‘MlúsdÓŸ#›şÙôçÈ¦?G6ı9²éÏ‘MlúsdÓŸc²ú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àú~¡_àWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_áWú~¥_á7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßà7ú~£ßàwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáwú~§ßáúş ?àúş ?àúş ?àúş ?àúş ?àúş ?àúş ?àúş ÿ²!.› »;ïuµÏã˜+ê¼Ï‹+g×w¯»s88…ßĞE£g
 endstream
 endobj
-21 0 obj
+22 0 obj
 <<
-/Contents 22 0 R
+/Contents 23 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 23 0 R
-/F1-1 24 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 24 0 R
+/F1-1 25 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -668,9 +723,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-22 0 obj
+23 0 obj
 <<
-/Length 7678
+/Length 7669
 >>
 stream
 q
@@ -962,7 +1017,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -996,15 +1050,6 @@ Q
 
 endstream
 endobj
-23 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 24 0 obj
 <<
 /BaseFont /Helvetica
@@ -1016,16 +1061,25 @@ endobj
 endobj
 25 0 obj
 <<
-/Contents 26 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 27 0 R
-/F1-1 28 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 28 0 R
+/F1-1 29 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -1037,9 +1091,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-26 0 obj
+27 0 obj
 <<
-/Length 7778
+/Length 7769
 >>
 stream
 q
@@ -1331,7 +1385,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -1365,15 +1418,6 @@ Q
 
 endstream
 endobj
-27 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 28 0 obj
 <<
 /BaseFont /Helvetica
@@ -1385,16 +1429,25 @@ endobj
 endobj
 29 0 obj
 <<
-/Contents 30 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+30 0 obj
+<<
+/Contents 31 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 31 0 R
-/F1-1 32 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 32 0 R
+/F1-1 33 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -1406,9 +1459,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-30 0 obj
+31 0 obj
 <<
-/Length 7844
+/Length 7835
 >>
 stream
 q
@@ -1696,7 +1749,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -1730,15 +1782,6 @@ Q
 
 endstream
 endobj
-31 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 32 0 obj
 <<
 /BaseFont /Helvetica
@@ -1750,16 +1793,25 @@ endobj
 endobj
 33 0 obj
 <<
-/Contents 34 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+34 0 obj
+<<
+/Contents 35 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 35 0 R
-/F1-1 36 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 36 0 R
+/F1-1 37 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -1771,9 +1823,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-34 0 obj
+35 0 obj
 <<
-/Length 7626
+/Length 7617
 >>
 stream
 q
@@ -2057,7 +2109,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -2091,15 +2142,6 @@ Q
 
 endstream
 endobj
-35 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 36 0 obj
 <<
 /BaseFont /Helvetica
@@ -2111,16 +2153,25 @@ endobj
 endobj
 37 0 obj
 <<
-/Contents 38 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+38 0 obj
+<<
+/Contents 39 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 39 0 R
-/F1-1 40 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 40 0 R
+/F1-1 41 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -2132,9 +2183,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-38 0 obj
+39 0 obj
 <<
-/Length 7826
+/Length 7817
 >>
 stream
 q
@@ -2426,7 +2477,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -2460,15 +2510,6 @@ Q
 
 endstream
 endobj
-39 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 40 0 obj
 <<
 /BaseFont /Helvetica
@@ -2480,16 +2521,25 @@ endobj
 endobj
 41 0 obj
 <<
-/Contents 42 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+42 0 obj
+<<
+/Contents 43 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 43 0 R
-/F1-1 44 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 44 0 R
+/F1-1 45 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -2501,9 +2551,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-42 0 obj
+43 0 obj
 <<
-/Length 7631
+/Length 7622
 >>
 stream
 q
@@ -2808,7 +2858,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -2842,15 +2891,6 @@ Q
 
 endstream
 endobj
-43 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 44 0 obj
 <<
 /BaseFont /Helvetica
@@ -2862,16 +2902,25 @@ endobj
 endobj
 45 0 obj
 <<
-/Contents 46 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+46 0 obj
+<<
+/Contents 47 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 47 0 R
-/F1-1 48 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 48 0 R
+/F1-1 49 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -2883,9 +2932,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-46 0 obj
+47 0 obj
 <<
-/Length 7912
+/Length 7903
 >>
 stream
 q
@@ -3173,7 +3222,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -3207,15 +3255,6 @@ Q
 
 endstream
 endobj
-47 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 48 0 obj
 <<
 /BaseFont /Helvetica
@@ -3227,16 +3266,25 @@ endobj
 endobj
 49 0 obj
 <<
-/Contents 50 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+50 0 obj
+<<
+/Contents 51 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 51 0 R
-/F1-1 52 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 52 0 R
+/F1-1 53 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -3248,9 +3296,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-50 0 obj
+51 0 obj
 <<
-/Length 8256
+/Length 8247
 >>
 stream
 q
@@ -3497,7 +3545,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -3531,15 +3578,6 @@ Q
 
 endstream
 endobj
-51 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 52 0 obj
 <<
 /BaseFont /Helvetica
@@ -3551,15 +3589,24 @@ endobj
 endobj
 53 0 obj
 <<
-/Contents 54 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+54 0 obj
+<<
+/Contents 55 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 55 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 56 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -3571,9 +3618,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-54 0 obj
+55 0 obj
 <<
-/Length 1800
+/Length 1791
 >>
 stream
 q
@@ -3658,7 +3705,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -3666,7 +3712,7 @@ Q
 
 endstream
 endobj
-55 0 obj
+56 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -3675,18 +3721,18 @@ endobj
 /Type /Font
 >>
 endobj
-56 0 obj
+57 0 obj
 <<
-/Contents 57 0 R
+/Contents 58 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 58 0 R
-/F1-1 59 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 59 0 R
+/F1-1 60 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -3698,9 +3744,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-57 0 obj
+58 0 obj
 <<
-/Length 7851
+/Length 7488
 >>
 stream
 q
@@ -3984,7 +4030,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -4014,46 +4059,9 @@ BT
 (Days 44 to 48) Tj
 T*
 ET
-1 1 1 rg
-n
-274.274 593.71 46.1012 15.16 re
-f*
-0.203922 0.211765 0.290196 rg
-BT
-/F1-1 9.7384 Tf
-11.68608 TL
-ET
-BT
-1 0 0 1 274.774 597.6052 Tm
-(Day 17710\054) Tj
-T*
-ET
-0.937255 0.909804 0.980392 rg
-n
-103.9192 369.72 46.364 14.32 re
-f*
-0.294118 0.294118 0.376471 rg
-BT
-/F1-1 9.1168 Tf
-10.94016 TL
-ET
-BT
-1 0 0 1 104.4192 373.4304 Tm
-(Day 17710\077) Tj
-T*
-ET
 Q
 
 endstream
-endobj
-58 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
 endobj
 59 0 obj
 <<
@@ -4066,16 +4074,25 @@ endobj
 endobj
 60 0 obj
 <<
-/Contents 61 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+61 0 obj
+<<
+/Contents 62 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 62 0 R
-/F1-1 63 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 63 0 R
+/F1-1 64 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -4087,9 +4104,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-61 0 obj
+62 0 obj
 <<
-/Length 7442
+/Length 7433
 >>
 stream
 q
@@ -4373,7 +4390,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -4407,15 +4423,6 @@ Q
 
 endstream
 endobj
-62 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 63 0 obj
 <<
 /BaseFont /Helvetica
@@ -4427,16 +4434,25 @@ endobj
 endobj
 64 0 obj
 <<
-/Contents 65 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+65 0 obj
+<<
+/Contents 66 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 66 0 R
-/F1-1 67 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 67 0 R
+/F1-1 68 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -4448,9 +4464,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-65 0 obj
+66 0 obj
 <<
-/Length 7180
+/Length 7171
 >>
 stream
 q
@@ -4694,7 +4710,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -4728,15 +4743,6 @@ Q
 
 endstream
 endobj
-66 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 67 0 obj
 <<
 /BaseFont /Helvetica
@@ -4748,15 +4754,24 @@ endobj
 endobj
 68 0 obj
 <<
-/Contents 69 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+69 0 obj
+<<
+/Contents 70 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 70 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 71 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -4768,9 +4783,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-69 0 obj
+70 0 obj
 <<
-/Length 1786
+/Length 1777
 >>
 stream
 q
@@ -4855,7 +4870,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -4863,7 +4877,7 @@ Q
 
 endstream
 endobj
-70 0 obj
+71 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4872,18 +4886,18 @@ endobj
 /Type /Font
 >>
 endobj
-71 0 obj
+72 0 obj
 <<
-/Contents 72 0 R
+/Contents 73 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 73 0 R
-/F1-1 74 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 74 0 R
+/F1-1 75 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -4895,9 +4909,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-72 0 obj
+73 0 obj
 <<
-/Length 7378
+/Length 7369
 >>
 stream
 q
@@ -5145,7 +5159,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -5179,15 +5192,6 @@ Q
 
 endstream
 endobj
-73 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
 74 0 obj
 <<
 /BaseFont /Helvetica
@@ -5199,15 +5203,24 @@ endobj
 endobj
 75 0 obj
 <<
-/Contents 76 0 R
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+76 0 obj
+<<
+/Contents 77 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 77 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 78 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -5219,9 +5232,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-76 0 obj
+77 0 obj
 <<
-/Length 1797
+/Length 1788
 >>
 stream
 q
@@ -5306,7 +5319,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -5314,7 +5326,7 @@ Q
 
 endstream
 endobj
-77 0 obj
+78 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5323,17 +5335,17 @@ endobj
 /Type /Font
 >>
 endobj
-78 0 obj
+79 0 obj
 <<
-/Contents 79 0 R
+/Contents 80 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 80 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 81 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -5345,9 +5357,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-79 0 obj
+80 0 obj
 <<
-/Length 7649
+/Length 7640
 >>
 stream
 q
@@ -5615,7 +5627,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -5623,7 +5634,7 @@ Q
 
 endstream
 endobj
-80 0 obj
+81 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5632,17 +5643,17 @@ endobj
 /Type /Font
 >>
 endobj
-81 0 obj
+82 0 obj
 <<
-/Contents 82 0 R
+/Contents 83 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
 /F1 6 0 R
-/F1-0 83 0 R
-/F2+0 9 0 R
-/F3+0 13 0 R
-/F4+0 17 0 R
+/F1-0 84 0 R
+/F2+0 10 0 R
+/F3+0 14 0 R
+/F4+0 18 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -5654,9 +5665,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-82 0 obj
+83 0 obj
 <<
-/Length 4838
+/Length 4829
 >>
 stream
 q
@@ -5796,7 +5807,6 @@ BT
 14.4 TL
 ET
 1 1 1 rg
-1 1 1 RG
 n
 39 18.375 110.09 12.5 re
 f*
@@ -5804,7 +5814,7 @@ Q
 
 endstream
 endobj
-83 0 obj
+84 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5814,97 +5824,98 @@ endobj
 >>
 endobj
 xref
-0 84
+0 85
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
 0000000233 00000 n 
 0000000282 00000 n 
-0000000555 00000 n 
-0000007833 00000 n 
-0000007940 00000 n 
-0000008047 00000 n 
-0000008154 00000 n 
-0000008782 00000 n 
-0000009009 00000 n 
-0000015372 00000 n 
-0000016127 00000 n 
-0000016758 00000 n 
-0000016982 00000 n 
-0000023388 00000 n 
-0000024145 00000 n 
-0000024773 00000 n 
-0000024999 00000 n 
-0000031975 00000 n 
-0000032726 00000 n 
-0000033003 00000 n 
-0000040734 00000 n 
-0000040842 00000 n 
-0000040950 00000 n 
-0000041227 00000 n 
-0000049058 00000 n 
-0000049166 00000 n 
-0000049274 00000 n 
-0000049551 00000 n 
-0000057448 00000 n 
-0000057556 00000 n 
-0000057664 00000 n 
-0000057941 00000 n 
-0000065620 00000 n 
-0000065728 00000 n 
-0000065836 00000 n 
-0000066113 00000 n 
-0000073992 00000 n 
-0000074100 00000 n 
-0000074208 00000 n 
-0000074485 00000 n 
-0000082169 00000 n 
-0000082277 00000 n 
-0000082385 00000 n 
-0000082662 00000 n 
-0000090627 00000 n 
-0000090735 00000 n 
-0000090843 00000 n 
-0000091120 00000 n 
-0000099429 00000 n 
-0000099537 00000 n 
-0000099645 00000 n 
-0000099909 00000 n 
-0000101762 00000 n 
-0000101870 00000 n 
-0000102147 00000 n 
-0000110051 00000 n 
-0000110159 00000 n 
-0000110267 00000 n 
-0000110544 00000 n 
-0000118039 00000 n 
-0000118147 00000 n 
-0000118255 00000 n 
-0000118532 00000 n 
-0000125765 00000 n 
-0000125873 00000 n 
-0000125981 00000 n 
-0000126245 00000 n 
-0000128084 00000 n 
-0000128192 00000 n 
-0000128469 00000 n 
-0000135900 00000 n 
-0000136008 00000 n 
-0000136116 00000 n 
-0000136380 00000 n 
-0000138230 00000 n 
-0000138338 00000 n 
-0000138602 00000 n 
-0000146304 00000 n 
-0000146412 00000 n 
-0000146676 00000 n 
-0000151567 00000 n 
+0000000568 00000 n 
+0000008402 00000 n 
+0000008509 00000 n 
+0000008616 00000 n 
+0000008723 00000 n 
+0000008830 00000 n 
+0000009459 00000 n 
+0000009686 00000 n 
+0000016049 00000 n 
+0000016804 00000 n 
+0000017435 00000 n 
+0000017659 00000 n 
+0000024065 00000 n 
+0000024822 00000 n 
+0000025450 00000 n 
+0000025676 00000 n 
+0000032652 00000 n 
+0000033403 00000 n 
+0000033681 00000 n 
+0000041403 00000 n 
+0000041511 00000 n 
+0000041619 00000 n 
+0000041897 00000 n 
+0000049719 00000 n 
+0000049827 00000 n 
+0000049935 00000 n 
+0000050213 00000 n 
+0000058101 00000 n 
+0000058209 00000 n 
+0000058317 00000 n 
+0000058595 00000 n 
+0000066265 00000 n 
+0000066373 00000 n 
+0000066481 00000 n 
+0000066759 00000 n 
+0000074629 00000 n 
+0000074737 00000 n 
+0000074845 00000 n 
+0000075123 00000 n 
+0000082798 00000 n 
+0000082906 00000 n 
+0000083014 00000 n 
+0000083292 00000 n 
+0000091248 00000 n 
+0000091356 00000 n 
+0000091464 00000 n 
+0000091742 00000 n 
+0000100042 00000 n 
+0000100150 00000 n 
+0000100258 00000 n 
+0000100523 00000 n 
+0000102367 00000 n 
+0000102475 00000 n 
+0000102753 00000 n 
+0000110294 00000 n 
+0000110402 00000 n 
+0000110510 00000 n 
+0000110788 00000 n 
+0000118274 00000 n 
+0000118382 00000 n 
+0000118490 00000 n 
+0000118768 00000 n 
+0000125992 00000 n 
+0000126100 00000 n 
+0000126208 00000 n 
+0000126473 00000 n 
+0000128303 00000 n 
+0000128411 00000 n 
+0000128689 00000 n 
+0000136111 00000 n 
+0000136219 00000 n 
+0000136327 00000 n 
+0000136592 00000 n 
+0000138433 00000 n 
+0000138541 00000 n 
+0000138806 00000 n 
+0000146499 00000 n 
+0000146607 00000 n 
+0000146872 00000 n 
+0000151754 00000 n 
 trailer
 <<
-/Size 84
+/Size 85
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-151675
+151862
 %%EOF
